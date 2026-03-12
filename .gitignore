@@ -108,3 +108,11 @@ venv.bak/
 /docker_setup/backup
 *.idea
 *.log
+build/
+install/
+log/
+__pycache__/
+*.pyc
+*.so
+.vscode/
+.idea/
